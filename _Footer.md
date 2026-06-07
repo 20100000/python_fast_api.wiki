@@ -12,5 +12,5 @@ Escolha um dos tópicos abaixo para explorar a documentação:
 2. **[Segurança, JWT e Guards](2.-Segurança,-JWT-e-Guards)**: Descubra como funciona o sistema de autenticação e os Guards declarativos inspirados no NestJS.
 3. **[Configurações de Ambiente (.env)](3.-Configurações-de-Ambiente-(.env))**: Veja como o Pydantic Settings blinda a inicialização da API validando segredos.
 4. **[Pipeline de CI (GitHub Actions)](4.-Pipeline-de-CI-(GitHub-Actions))**: Como os testes são validados na nuvem a cada Pull Request.
-4. **[Analise da IA](4.-Pipeline-de-CI-(GitHub-Actions))**: Um relatório disponivel pelo Geminini.
+5. **[Analise da IA](5.-Relatorio-Gemini)**: Um relatório disponivel pelo Geminini.
 
